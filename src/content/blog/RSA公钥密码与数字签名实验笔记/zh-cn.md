@@ -7,7 +7,7 @@ slugId: rsa-lab-notes
 image: "./cover-ai.webp"
 tags: ["密码学", "RSA", "数字签名"]
 category: "课程笔记"
-draft: true
+draft: false
 ---
 
 <!-- 用自己的经历和运行记录替换【待写】。还没完成的实验可以记下卡住的位置。准备发布时再将 draft 改为 false。 -->
