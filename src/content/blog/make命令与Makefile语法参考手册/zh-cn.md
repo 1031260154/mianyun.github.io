@@ -4,7 +4,7 @@ pubDate: 2026-07-13
 description: "从 make 的常用运行指令出发，整理 Makefile 规则、伪目标、变量、注释与 C 项目模板。"
 author: "眠云"
 slugId: makefile-syntax-reference
-image: ""
+image: "./cover-ai.webp"
 tags: ["make","Makefile","构建工具","C语言"]
 category: "小学期"
 draft: false

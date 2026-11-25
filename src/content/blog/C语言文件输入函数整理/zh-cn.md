@@ -4,7 +4,7 @@ pubDate: 2026-07-13
 description: "整理 C 语言中通过 FILE 流读取数据的 fread、fscanf、fgets、fgetc 与 getc 函数。"
 author: "眠云"
 slugId: c-file-input-functions-reference
-image: ""
+image: "./cover-ai.webp"
 tags: ["C语言","文件IO","标准库"]
 category: "小学期"
 draft: false

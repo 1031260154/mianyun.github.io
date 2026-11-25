@@ -7,6 +7,7 @@ slugId: csapp-attacklab-process
 tags: ["csapp"]
 category: "csapp"
 draft: false
+image: "./cover-ai.webp"
 ---
 
 Attack Lab 不是“照着固定字符串输入就能过”的实验。每个人拿到的 cookie、缓冲区大小、函数地址和 gadget 地址都可能不同，所以真正可迁移的答案不是某一串十六进制，而是一套从二进制中重新发现答案的方法。

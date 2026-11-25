@@ -7,6 +7,7 @@ slugId: csapp-bomblab-process
 tags: ["csapp"]
 category: "csapp"
 draft: false
+image: "./cover-ai.webp"
 ---
 
 Bomb Lab 不是猜密码，而是把没有源代码的可执行程序当成证据，从比较指令、跳转条件、寄存器变化和内存布局中反推出每一关的约束。每个人下载到的 bomb 都是独立生成的，所以网上的固定答案只能帮助理解格式，不能替代自己的反汇编和调试。

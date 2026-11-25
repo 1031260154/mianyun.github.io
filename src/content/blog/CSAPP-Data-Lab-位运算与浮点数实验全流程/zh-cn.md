@@ -7,6 +7,7 @@ slugId: csapp-datalab-process
 tags: ["csapp"]
 category: "csapp"
 draft: false
+image: "./cover-ai.webp"
 ---
 
 Data Lab 表面上是“把几个函数补出来”，真正训练的却是另一种能力：当高级语言的常规工具被限制后，能不能从位级表示重新建立问题模型，再用实验工具验证自己的推理。

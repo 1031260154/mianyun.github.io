@@ -4,7 +4,7 @@ pubDate: 2026-07-05
 description: "面向 C/C++ 开发与服务器排障，集中整理文件操作、文本处理、构建、进程、权限、管道和性能分析命令。"
 author: "眠云"
 slugId: linux-bash-command-quick-reference
-image: ""
+image: "./cover-ai.webp"
 tags: ["Linux","Bash","命令行"]
 category: "小学期"
 draft: false

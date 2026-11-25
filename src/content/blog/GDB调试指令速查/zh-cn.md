@@ -4,7 +4,7 @@ pubDate: 2026-07-13
 description: "覆盖 GDB 的启动、运行控制、断点、内存寄存器、调用栈以及汇编映射等常用调试操作。"
 author: "眠云"
 slugId: gdb-debug-command-reference
-image: ""
+image: "./cover-ai.webp"
 tags: ["GDB","C语言","调试"]
 category: "小学期"
 draft: false

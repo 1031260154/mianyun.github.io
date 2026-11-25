@@ -4,7 +4,7 @@ pubDate: 2026-07-07
 description: "从编译插桩、运行程序到生成覆盖率报告，整理 gcov 的标准工作流与常用进阶参数。"
 author: "眠云"
 slugId: gcov-coverage-command-guide
-image: ""
+image: "./cover-ai.webp"
 tags: ["C语言","Linux","测试覆盖率"]
 category: "小学期"
 draft: false

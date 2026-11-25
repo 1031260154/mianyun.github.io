@@ -4,7 +4,7 @@ pubDate: 2026-03-23
 description: "系统梳理 Markdown 从基础排版到进阶写作的常用语法、示例和实践规范。"
 author: "眠云"
 slugId: markdown-syntax-complete-guide
-image: ""
+image: "./cover-ai.webp"
 tags: ["Markdown", "写作", "文档工具"]
 category: "技术笔记"
 draft: false

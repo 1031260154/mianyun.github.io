@@ -4,7 +4,7 @@ pubDate: 2026-03-14
 description: 记录本博客系统的文章更新、清理与自动化部署全流程。
 author: 眠云
 slugId: blog-management-guide
-image: "./cover.webp"
+image: "./cover-ai.webp"
 tags: ["指南"]
 category: "指南"
 draft: false

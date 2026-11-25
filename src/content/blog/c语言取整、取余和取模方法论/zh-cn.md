@@ -4,7 +4,7 @@ pubDate: 2026-08-20
 description: 请在此处填写文章简述
 author: 眠云
 slugId: c语言取整取余和取模方法论-1787221498
-image: "./cover.jpg"
+image: "./cover-ai.webp"
 tags: ["技术笔记"]
 category: "技术笔记"
 draft: false

@@ -16,10 +16,10 @@ export function baseUrl(path: string) {
 /**
  * 将相对于content/blog目录的路径转换为相对于src目录的路径
  * @param contentPath 相对于content/blog目录的路径
- * @param blogName 博客文章的名称/ID，用于构建完整路径
+ * @param entry 博客文章的 ID 和源文件路径
  * @returns 相对于src目录的路径
  */
-export function blogCoverUrl(contentPath: string, blogName: string): string {
+export function blogCoverUrl(contentPath: string, entry: { id: string; filePath?: string }): string {
 
     if (!contentPath) return '';
     
@@ -35,8 +35,9 @@ export function blogCoverUrl(contentPath: string, blogName: string): string {
     // 移除可能的前导斜杠
     const normalizedPath = contentPath.startsWith('/') ? contentPath.slice(1) : contentPath;
     
-    // 构造相对于src目录的路径，包含博客名称文件夹
-    return joinUrl("content/blog/", blogName, normalizedPath)
+    // Astro 的文章 ID 可能和源目录名不同，封面跟随源文件定位。
+    const sourceDir = entry.filePath?.replace(/^src\//, "").replace(/\/[^/]+$/, "");
+    return joinUrl(sourceDir ?? joinUrl("content/blog", entry.id), normalizedPath);
 }
 
 export function getRelativeLocaleUrl(lang: string, path: string) : string { 

@@ -7,6 +7,7 @@ slugId: csapp-linklab-process
 tags: ["csapp"]
 category: "csapp"
 draft: false
+image: "./cover-ai.webp"
 ---
 
 Link Lab 让我第一次把“gcc 编译并运行”拆成了可以逐字节验证的过程：编译器留下未决符号，汇编器写入重定位条目，链接器完成符号解析、节合并和地址修正；使用共享库时，PLT 和 GOT 又把部分地址绑定延迟到运行时。

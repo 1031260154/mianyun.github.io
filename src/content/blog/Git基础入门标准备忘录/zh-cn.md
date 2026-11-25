@@ -4,7 +4,7 @@ pubDate: 2026-07-06
 description: "整理 Git 的安装配置、提交、远程仓库、分支、合并、推拉、贮藏、重置与变基操作。"
 author: "眠云"
 slugId: git-basics-reference-memo
-image: ""
+image: "./cover-ai.webp"
 tags: ["Git","版本控制","工程协作"]
 category: "小学期"
 draft: false

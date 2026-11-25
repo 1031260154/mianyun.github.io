@@ -4,7 +4,7 @@ pubDate: 2026-07-13
 description: "整理 Linux 进程创建、终止、同步、exec 函数族以及 Shell 内置 exec 命令的核心概念。"
 author: "眠云"
 slugId: linux-process-function-reference
-image: ""
+image: "./cover-ai.webp"
 tags: ["Linux","C语言","进程"]
 category: "小学期"
 draft: false

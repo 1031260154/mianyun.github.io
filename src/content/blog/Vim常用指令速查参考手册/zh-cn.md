@@ -4,7 +4,7 @@ pubDate: 2026-07-13
 description: "按模式切换、光标移动、编辑、查找替换、可视选择、保存退出和分屏整理 Vim 常用指令。"
 author: "眠云"
 slugId: vim-command-quick-reference
-image: ""
+image: "./cover-ai.webp"
 tags: ["Vim","编辑器","命令行"]
 category: "小学期"
 draft: false
